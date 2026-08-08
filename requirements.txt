@@ -1,0 +1,10 @@
+fastapi
+sqlalchemy
+pydantic_settings
+Alembic
+python-jose[cryptography]
+passlib
+uvicorn
+psycopg2
+pydantic[email]
+python-multipart
